@@ -1,27 +1,37 @@
-# 💫 About Me:
+# Parth Trivedi
 
-Hi there! 👋<br>I’m Parth Trivedi, a student at IIT Tirupati.<br><br>🌱 I’m currently learning Machine Learning and Data Structures & Algorithms (DSA).<br>💬 Ask me about Web Development<br>📫 How to reach me: ce21b024@iittp.ac.in<br>😄 Pronouns: He/him.<br>⚡ Fun fact: I love exploring new tech trends and am always up for a good coding challenge!
+**PhD Scholar, Infrastructure Engineering and Management**<br>
+Department of Civil Engineering, IIT Kanpur
 
-## 🌐 Socials:
+[![Portfolio](https://img.shields.io/badge/Portfolio-163A5F?style=for-the-badge)](https://parth-trivedi.onrender.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/parth-trivedi-357916268)
+[![Email](https://img.shields.io/badge/Email-555F6C?style=for-the-badge)](mailto:parthtrivedi0612@gmail.com)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/parth-trivedi-357916268)
+I'm a civil engineer who also writes software. My interests are construction technology and management, lean construction, and using data and machine learning in infrastructure projects. I completed my B.Tech in Civil Engineering at IIT Tirupati, and I also build full-stack web applications.
 
-# 💻 Tech Stack:
+| Project | What I did | Tools |
+| :--- | :--- | :--- |
+| **Buckling load prediction of castellated columns** | Built ANN, Decision Tree and Random Forest models to predict buckling loads from finite element data | Python, Scikit-learn |
+| **Portfolio website** | Designed, built and deployed [my personal site](https://parth-trivedi.onrender.com) | React, Bootstrap |
+| **Pedestrian pony truss bridge** | Designed a 3D-lattice bridge that won first place in the Civil Conclave case study | ANSYS |
+| **G+4 residential building: estimation and planning** | Prepared the quantities, BOQ, cost estimate and construction schedule in a team of six | MS Project |
+| **G+2 RCC residential building: analysis and design** | Modelled the frame and designed its members to IS 456 in a team of five | ETABS |
 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Pug](https://img.shields.io/badge/Pug-FFF?style=for-the-badge&logo=pug&logoColor=A86454) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
+## Skills
 
-# 📊 GitHub Stats:
+| Area | Tools |
+| :--- | :--- |
+| **Languages** | Python, C, C++, Java, JavaScript, SQL, HTML, CSS |
+| **Machine learning and data** | Scikit-learn, TensorFlow, Keras, Pandas, NumPy, Matplotlib |
+| **Web development** | React, Node.js, Express, MongoDB, Bootstrap, Pug |
+| **Civil engineering** | ETABS, ABAQUS, ANSYS, AutoCAD, MS Project |
+| **Design** | Figma, Canva |
 
-![](https://github-readme-stats.vercel.app/api?username=Parth06Git&theme=radical&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Parth06Git&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Parth06Git&theme=radical&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+## Teaching
 
-### ✍️ Random Dev Quote
+- **Computational Methods in Engineering (ESO208)**, IIT Kanpur: teaching assistant for 208 students
+- **Principles of Construction Management**, NPTEL: teaching assistant for a course with 3,983 learners
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## Get in Touch
 
----
-
-[![](https://visitcount.itsvg.in/api?id=Parth06Git&icon=6&color=5)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+I'm happy to talk about research, construction technology or software projects. The best way to reach me is by [email](mailto:parthtrivedi0612@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/parth-trivedi-357916268).
