@@ -7,7 +7,7 @@ Department of Civil Engineering, IIT Kanpur
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/parth-trivedi-357916268)
 [![Email](https://img.shields.io/badge/Email-555F6C?style=for-the-badge)](mailto:parthtrivedi0612@gmail.com)
 
-I'm a civil engineer who also writes software. My interests are construction technology and management, lean construction, and using data and machine learning in infrastructure projects. I completed my B.Tech in Civil Engineering at IIT Tirupati, and I also build full-stack web applications.
+I'm a civil engineer who also writes software. My interests are construction technology and asset management, lean construction, and using data and machine learning in infrastructure projects. I completed my B.Tech in Civil Engineering at IIT Tirupati, and I also build full-stack web applications.
 
 | Project | What I did | Tools |
 | :--- | :--- | :--- |
@@ -27,7 +27,7 @@ I'm a civil engineer who also writes software. My interests are construction tec
 | **Civil engineering** | ETABS, ABAQUS, ANSYS, AutoCAD, MS Project |
 | **Design** | Figma, Canva |
 
-## Teaching
+## Teaching Assistant
 
 - **Computational Methods in Engineering (ESO208)**, IIT Kanpur: teaching assistant for 208 students
 - **Principles of Construction Management**, NPTEL: teaching assistant for a course with 3,983 learners
